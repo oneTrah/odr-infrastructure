@@ -1,0 +1,4 @@
+.env
+*.log
+postgres_data/
+redis_data/
